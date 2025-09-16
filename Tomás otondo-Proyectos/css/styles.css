@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Changa:wght@700&display=swap');
+
+.font-gamer {
+  font-family: 'Orbitron', 'Changa', Arial, sans-serif;
+  letter-spacing: 0.08em;
+}
+
+.benefit-card, .review-card {
+  background: rgba(30, 30, 30, 0.85);
+  border-radius: 1rem;
+  box-shadow: 0 0 16px 2px #ffb30044;
+  padding: 1.5rem 1rem;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.benefit-card:hover, .review-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 32px 4px #ffb300cc;
+}
+
+.text-gold-400 {
+  color: #FFD700;
+}
+.border-gold-500 {
+  border-color: #FFD700;
+}
+
+.neon-btn {
+  box-shadow: 0 0 12px 2px #FFD700, 0 0 32px 4px #ff1744;
+  border: 2px solid #FFD700;
+}
+
+/* Animación de partículas: el canvas va en el fondo */
+#particles-bg {
+  pointer-events: none;
+  z-index: 0;
+}

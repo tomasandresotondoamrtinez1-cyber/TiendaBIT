@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Auriculares Bluetooth Gamer - Edición China</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <link href="styles.css" rel="stylesheet">
+</head>
+<body class="bg-black text-white font-sans relative overflow-x-hidden">
+  <!-- Animación de partículas -->
+  <canvas id="particles-bg" class="fixed top-0 left-0 w-full h-full -z-10"></canvas>
+
+  <!-- Hero Section -->
+  <section class="flex flex-col items-center justify-center min-h-screen bg-gradient-to-b from-black via-red-900 to-black relative">
+    <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=600&q=80" alt="Auriculares Gamer" class="w-64 h-64 object-contain drop-shadow-2xl mb-6 animate-pulse rounded-full border-4 border-gold-500">
+    <h1 class="text-4xl md:text-6xl font-extrabold text-red-500 mb-4 tracking-widest font-gamer">Poder en tu juego, estilo en tu mundo</h1>
+    <button id="cta-main" class="mt-4 px-10 py-4 bg-gradient-to-r from-red-600 via-yellow-400 to-red-600 text-black font-bold text-xl rounded-full shadow-lg neon-btn transition-transform transform hover:scale-110 hover:shadow-yellow-400/80">Compra Ahora</button>
+  </section>
+
+  <!-- Beneficios clave -->
+  <section class="py-16 bg-black">
+    <div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-8">
+      <div class="benefit-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/727/727245.png" alt="Sonido 3D" class="w-16 mx-auto mb-4">
+        <h3 class="text-xl font-bold text-gold-400 mb-2">Sonido envolvente 3D</h3>
+        <p>Vive cada partida con máxima inmersión.</p>
+      </div>
+      <div class="benefit-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/3103/3103446.png" alt="Batería" class="w-16 mx-auto mb-4">
+        <h3 class="text-xl font-bold text-gold-400 mb-2">Batería de larga duración</h3>
+        <p>Hasta 30 horas de juego sin interrupciones.</p>
+      </div>
+      <div class="benefit-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/1041/1041916.png" alt="Bluetooth" class="w-16 mx-auto mb-4">
+        <h3 class="text-xl font-bold text-gold-400 mb-2">Bluetooth 5.0</h3>
+        <p>Conexión estable y sin retrasos.</p>
+      </div>
+      <div class="benefit-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/3523/3523887.png" alt="LED" class="w-16 mx-auto mb-4">
+        <h3 class="text-xl font-bold text-gold-400 mb-2">Luces LED RGB</h3>
+        <p>Estilo gamer con iluminación personalizable.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Prueba social -->
+  <section class="py-12 bg-gradient-to-r from-black via-red-900 to-black">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-3xl font-bold text-gold-400 mb-8">Lo que dicen otros gamers</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="review-card">
+          <p class="mb-2">“¡El sonido es brutal y las luces son lo más!”</p>
+          <div class="flex justify-center mb-1">
+            <span class="text-yellow-400">★★★★★</span>
+          </div>
+          <span class="text-sm text-gray-300">- Alex, 17 años</span>
+        </div>
+        <div class="review-card">
+          <p class="mb-2">“Nunca se me corta la conexión, perfectos para jugar en equipo.”</p>
+          <div class="flex justify-center mb-1">
+            <span class="text-yellow-400">★★★★★</span>
+          </div>
+          <span class="text-sm text-gray-300">- Mei, 16 años</span>
+        </div>
+        <div class="review-card">
+          <p class="mb-2">“La batería dura días, y el diseño es 🔥.”</p>
+          <div class="flex justify-center mb-1">
+            <span class="text-yellow-400">★★★★★</span>
+          </div>
+          <span class="text-sm text-gray-300">- Juan, 18 años</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Oferta especial limitada -->
+  <section class="py-12 bg-black text-center">
+    <h2 class="text-2xl font-bold text-red-500 mb-4">¡Oferta especial por tiempo limitado!</h2>
+    <div class="flex flex-col items-center justify-center mb-4">
+      <span class="text-lg text-gold-400 mb-2">Descuento exclusivo: <span class="font-extrabold text-3xl text-yellow-400">-30%</span></span>
+      <div id="countdown" class="text-2xl font-mono text-red-400 bg-black px-6 py-2 rounded-lg border-2 border-yellow-400 inline-block mb-2"></div>
+      <button id="cta-discount" class="mt-2 px-8 py-3 bg-gradient-to-r from-yellow-400 via-red-600 to-yellow-400 text-black font-bold text-lg rounded-full shadow-lg neon-btn transition-transform transform hover:scale-110 hover:shadow-red-400/80">Aprovecha el Descuento</button>
+    </div>
+  </section>
+
+  <!-- Sección comparativa -->
+  <section class="py-12 bg-gradient-to-r from-black via-yellow-900 to-black">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="text-2xl font-bold text-gold-400 mb-6 text-center">¿Por qué elegirnos?</h2>
+      <table class="w-full text-center border-collapse bg-black bg-opacity-70 rounded-lg overflow-hidden">
+        <thead>
+          <tr class="bg-yellow-900 text-yellow-300">
+            <th class="py-2 px-4">Características</th>
+            <th class="py-2 px-4">Nuestros</th>
+            <th class="py-2 px-4">Comunes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="border-b border-yellow-700">
+            <td class="py-2 px-4">Sonido 3D</td>
+            <td class="text-green-400 font-bold">✔️</td>
+            <td class="text-red-400">✖️</td>
+          </tr>
+          <tr class="border-b border-yellow-700">
+            <td class="py-2 px-4">Luces LED RGB</td>
+            <td class="text-green-400 font-bold">✔️</td>
+            <td class="text-red-400">✖️</td>
+          </tr>
+          <tr class="border-b border-yellow-700">
+            <td class="py-2 px-4">Bluetooth 5.0</td>
+            <td class="text-green-400 font-bold">✔️</td>
+            <td class="text-red-400">✖️</td>
+          </tr>
+          <tr>
+            <td class="py-2 px-4">Batería 30h</td>
+            <td class="text-green-400 font-bold">✔️</td>
+            <td class="text-red-400">✖️</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Garantía + seguridad -->
+  <section class="py-8 bg-black text-center">
+    <p class="text-lg text-gold-400 font-semibold">30 días de prueba o devolución garantizada. ¡Compra sin miedo!</p>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-8 bg-gradient-to-r from-black via-red-900 to-black text-center">
+    <div class="flex flex-col md:flex-row items-center justify-center gap-6 mb-4">
+      <a href="#" class="text-xl text-green-400 hover:text-yellow-400 transition">WhatsApp</a>
+      <a href="#" class="text-xl text-pink-400 hover:text-yellow-400 transition">Instagram</a>
+      <a href="#" class="text-xl text-blue-400 hover:text-yellow-400 transition">TikTok</a>
+    </div>
+    <form class="max-w-md mx-auto flex flex-col md:flex-row gap-2 justify-center">
+      <input type="email" placeholder="Tu email para ofertas" class="px-4 py-2 rounded-l-lg text-black focus:outline-none" required>
+      <button type="submit" class="px-6 py-2 bg-yellow-400 text-black font-bold rounded-r-lg hover:bg-red-500 transition">Suscribirme</button>
+    </form>
+    <p class="mt-4 text-gray-400 text-sm">&copy; 2025 Auriculares Gamer. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
